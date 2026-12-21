@@ -395,7 +395,7 @@ export const DESIGNER_GUIDE_ROWS = {
   ko: [
     { service: '가르마펌 · 레이어드컷 · 아이롱펌', designer: '서현 실장' },
     { service: '허쉬펌 · 그레이스펌 · 디자인 염색컬러 · 퍼스널 컨설팅전문', designer: '공주 원장' },
-    { service: '퍼스널 염색 · 새치커버 · 남성컷 · 다운펌', designer: '매력 부원장' },
+    { service: '퍼스널 염색 · 새치커버 · 남성컷 · 다운펌', designer: '김상규 부원장' },
     { service: '매직과 볼륨매직 · 퍼스널케어', designer: '윤빈 디자이너' },
   ],
   en: [
