@@ -450,8 +450,8 @@ export const SERVICE_PAGES_I18N = {
         },
         {
           name: "Women's Cut",
-          desc: 'Easy-care layered cut tailored to face shape (Stylist ₩23,000 / Chief·Vice Dir. ₩25,000 / Director ₩28,000)',
-          price: '₩23,000',
+          desc: 'Easy-care layered cut tailored to face shape (Stylist ₩22,000 / Chief·Vice Dir. ₩25,000 / Director ₩28,000)',
+          price: '₩22,000',
           time: '40 min',
           portfolio: SERVICE_PAGES.cut.priceRows[1].portfolio,
         },
@@ -472,7 +472,7 @@ export const SERVICE_PAGES_I18N = {
         {
           name: 'Down Perm Cut',
           desc: 'Side down perm + haircut to flatten sticking side hair naturally',
-          price: '₩40,000',
+          price: '₩45,000',
           time: '60 min',
           portfolio: SERVICE_PAGES.cut.priceRows[4].portfolio,
         },
@@ -618,10 +618,10 @@ export const SERVICE_PAGES_I18N = {
       ],
       priceRows: [
         { name: 'メンズカット', desc: '骨格・毛流分析後の整ったメンズカット（スタイリスト 20,000ウォン / 室長・副院長 22,000ウォン / 院長 25,000ウォン）', price: '20,000ウォン', time: '30分', portfolio: [] },
-        { name: 'レディースカット', desc: '顔型・髪の流れに合わせたお手入れしやすいレイヤーカット（スタイリスト 23,000ウォン / 室長・副院長 25,000ウォン / 院長 28,000ウォン）', price: '23,000ウォン', time: '40分', portfolio: SERVICE_PAGES.cut.priceRows[1].portfolio },
+        { name: 'レディースカット', desc: '顔型・髪の流れに合わせたお手入れしやすいレイヤーカット（スタイリスト 22,000ウォン / 室長・副院長 25,000ウォン / 院長 28,000ウォン）', price: '22,000ウォン', time: '40分', portfolio: SERVICE_PAGES.cut.priceRows[1].portfolio },
         { name: 'ジュニアカット', desc: '13歳以下のジュニア専用カスタムカット', price: '18,000ウォン', time: '30分', portfolio: [] },
         { name: '前髪カット', desc: '顔型とサイドラインに合わせた前髪・サイドバングカット', price: '3,000ウォン', time: '15分', portfolio: [] },
-        { name: 'ダウンパーマカット', desc: 'サイドの浮きを抑え自然に収まるサイドダウンパーマ＋カット', price: '40,000ウォン', time: '60分', portfolio: SERVICE_PAGES.cut.priceRows[4].portfolio },
+        { name: 'ダウンパーマカット', desc: 'サイドの浮きを抑え自然に収まるサイドダウンパーマ＋カット', price: '45,000ウォン', time: '60分', portfolio: SERVICE_PAGES.cut.priceRows[4].portfolio },
       ],
       priceNotes: [
         'メンズカットとレディースカットはスタイリスト基準料金であり、職級別の差額料金が適用されます。',
@@ -764,10 +764,10 @@ export const SERVICE_PAGES_I18N = {
       ],
       priceRows: [
         { name: '男士剪发', desc: '分析头型与发流后的精致男士剪发（设计师 20,000韩元 / 室长·副院长 22,000韩元 / 院长 25,000韩元）', price: '20,000韩元', time: '30分钟', portfolio: [] },
-        { name: '女士剪发', desc: '贴合脸型与发流的易打理层次剪（设计师 23,000韩元 / 室长·副院长 25,000韩元 / 院长 28,000韩元）', price: '23,000韩元', time: '40分钟', portfolio: SERVICE_PAGES.cut.priceRows[1].portfolio },
+        { name: '女士剪发', desc: '贴合脸型与发流的易打理层次剪（设计师 22,000韩元 / 室长·副院长 25,000韩元 / 院长 28,000韩元）', price: '22,000韩元', time: '40分钟', portfolio: SERVICE_PAGES.cut.priceRows[1].portfolio },
         { name: '青少年/儿童剪发 (Junior Cut)', desc: '13岁以下青少年及儿童专属定制剪发', price: '18,000韩元', time: '30分钟', portfolio: [] },
         { name: '刘海修剪', desc: '贴合脸型与侧脸线条的刘海·侧刘海设计修剪', price: '3,000韩元', time: '15分钟', portfolio: [] },
-        { name: '服帖烫剪发 (Down Perm Cut)', desc: '防止两侧炸毛、自然服帖的侧边服帖烫 + 剪发', price: '40,000韩元', time: '60分钟', portfolio: SERVICE_PAGES.cut.priceRows[4].portfolio },
+        { name: '服帖烫剪发 (Down Perm Cut)', desc: '防止两侧炸毛、自然服帖的侧边服帖烫 + 剪发', price: '45,000韩元', time: '60分钟', portfolio: SERVICE_PAGES.cut.priceRows[4].portfolio },
       ],
       priceNotes: [
         '男士剪发与女士剪发为设计师基准价格，不同职级适用差额价格。',
@@ -903,7 +903,7 @@ export const FAQS_I18N = {
     },
     {
       q: 'Do prices vary by stylist?',
-      a: "Men's Cut and Women's Cut prices are based on the Stylist tier (Men's ₩20,000 / Women's ₩23,000), with tiered pricing by rank (Chief Stylist & Vice Director: Men's ₩22,000 · Women's ₩25,000 / Director: Men's ₩25,000 · Women's ₩28,000). Perms and coloring may vary by hair length (S +₩10,000, M +₩20,000, L +₩30,000, LL +₩40,000) and hair condition, which we explain clearly before starting.",
+      a: "Men's Cut and Women's Cut prices are based on the Stylist tier (Men's ₩20,000 / Women's ₩22,000), with tiered pricing by rank (Chief Stylist & Vice Director: Men's ₩22,000 · Women's ₩25,000 / Director: Men's ₩25,000 · Women's ₩28,000). Perms and coloring may vary by hair length (S +₩10,000, M +₩20,000, L +₩30,000, LL +₩40,000) and hair condition, which we explain clearly before starting.",
     },
     {
       q: 'Are there any ongoing discounts or promotions?',
@@ -949,7 +949,7 @@ export const FAQS_I18N = {
     },
     {
       q: 'スタイリストごとに料金が異なりますか？',
-      a: 'メンズカットとレディースカットはスタイリスト基準料金（メンズ 20,000ウォン / レディース 23,000ウォン）であり、職級別の差額料金が適用されます（室長・副院長：メンズ 22,000ウォン・レディース 25,000ウォン / 院長：メンズ 25,000ウォン・レディース 28,000ウォン）。パーマ・カラーは髪の長さ（S +1万、M +2万、L +3万、LL +4万ウォン）や髪の状態により異なる場合があり、施術前のカウンセリング時に正確にご案内いたします。',
+      a: 'メンズカットとレディースカットはスタイリスト基準料金（メンズ 20,000ウォン / レディース 22,000ウォン）であり、職級別の差額料金が適用されます（室長・副院長：メンズ 22,000ウォン・レディース 25,000ウォン / 院長：メンズ 25,000ウォン・レディース 28,000ウォン）。パーマ・カラーは髪の長さ（S +1万、M +2万、L +3万、LL +4万ウォン）や髪の状態により異なる場合があり、施術前のカウンセリング時に正確にご案内いたします。',
     },
     {
       q: '実施中の割引はありますか？',
@@ -995,7 +995,7 @@ export const FAQS_I18N = {
     },
     {
       q: '不同发型师的价格不一样吗？',
-      a: '男士剪发与女士剪发为设计师基准价格（男士 20,000韩元 / 女士 23,000韩元），按职级适用差额价格（室长·副院长：男士 22,000·女士 25,000韩元 / 院长：男士 25,000·女士 28,000韩元）。烫发与染发会根据发长（S +1万、M +2万、L +3万、LL +4万韩元）及发质状态有所差异，施术前咨询时会为您准确说明。',
+      a: '男士剪发与女士剪发为设计师基准价格（男士 20,000韩元 / 女士 22,000韩元），按职级适用差额价格（室长·副院长：男士 22,000·女士 25,000韩元 / 院长：男士 25,000·女士 28,000韩元）。烫发与染发会根据发长（S +1万、M +2万、L +3万、LL +4万韩元）及发质状态有所差异，施术前咨询时会为您准确说明。',
     },
     {
       q: '目前有哪些优惠活动？',

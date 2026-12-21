@@ -16,7 +16,7 @@ export const PORTFOLIO_ITEMS = {
     id: 'cut-women-01-nana',
     style: '하이레이어드컷',
     menu: '여성컷',
-    price: '23,000원 40분',
+    price: '22,000원 40분',
     full: assetUrl('/images/style/cut-women-01-nana.jpg'),
     thumb: assetUrl('/images/style/cut-women-01-nana-thumb.jpg'),
     w: 900,
@@ -34,7 +34,7 @@ export const PORTFOLIO_ITEMS = {
     id: 'cut-women-02-han',
     style: '태슬컷',
     menu: '여성컷',
-    price: '23,000원 40분',
+    price: '22,000원 40분',
     full: assetUrl('/images/style/cut-women-02-han.jpg'),
     thumb: assetUrl('/images/style/cut-women-02-han-thumb.jpg'),
     w: 900,
@@ -52,7 +52,7 @@ export const PORTFOLIO_ITEMS = {
     id: 'cut-women-03-han',
     style: '허쉬컷',
     menu: '여성컷',
-    price: '23,000원 40분',
+    price: '22,000원 40분',
     full: assetUrl('/images/style/cut-women-03-han.jpg'),
     thumb: assetUrl('/images/style/cut-women-03-han-thumb.jpg'),
     w: 900,
@@ -70,7 +70,7 @@ export const PORTFOLIO_ITEMS = {
     id: 'cut-downperm-01-soyoung',
     style: '시스루댄디컷',
     menu: '다운펌컷',
-    price: '40,000원 60분',
+    price: '45,000원 60분',
     full: assetUrl('/images/style/cut-downperm-01-soyoung.jpg'),
     thumb: assetUrl('/images/style/cut-downperm-01-soyoung-thumb.jpg'),
     w: 900,
@@ -88,7 +88,7 @@ export const PORTFOLIO_ITEMS = {
     id: 'cut-downperm-02-jiwon',
     style: '시스루댄디컷',
     menu: '다운펌컷',
-    price: '40,000원 60분',
+    price: '45,000원 60분',
     full: assetUrl('/images/style/cut-downperm-02-jiwon.jpg'),
     thumb: assetUrl('/images/style/cut-downperm-02-jiwon-thumb.jpg'),
     w: 900,
@@ -383,8 +383,8 @@ export const SERVICE_PAGES = {
       },
       {
         name: '여성컷',
-        desc: '얼굴형·모발 흐름에 맞춘 손질 편한 레이어드 커트 (디자이너 23,000원 / 실장·부원장 25,000원 / 원장 28,000원)',
-        price: '23,000원',
+        desc: '얼굴형·모발 흐름에 맞춘 손질 편한 레이어드 커트 (디자이너 22,000원 / 실장·부원장 25,000원 / 원장 28,000원)',
+        price: '22,000원',
         time: '40분',
         portfolio: [
           PORTFOLIO_ITEMS.cutWomen01Nana,
@@ -409,7 +409,7 @@ export const SERVICE_PAGES = {
       {
         name: '다운펌컷',
         desc: '옆머리 뜸 방지, 자연스럽게 정돈되는 다운펌 + 커트',
-        price: '40,000원',
+        price: '45,000원',
         time: '60분',
         portfolio: [
           PORTFOLIO_ITEMS.cutDownperm01Soyoung,
@@ -709,7 +709,7 @@ export const FAQS = [
   },
   {
     q: '가격이 디자이너마다 다른가요?',
-    a: '남성컷과 여성컷은 디자이너 기준 금액(남성컷 20,000원 / 여성컷 23,000원)이며 직급 별 차등 금액이 적용됩니다(실장·부원장 남성컷 22,000원·여성컷 25,000원 / 원장 남성컷 25,000원·여성컷 28,000원). 펌·염색은 기장(S 1만원, M 2만원, L 3만원, LL 4만원 추가)과 모발 상태에 따라 차이가 있을 수 있으며, 시술 전 상담 시 정확히 안내해 드립니다.',
+    a: '남성컷과 여성컷은 디자이너 기준 금액(남성컷 20,000원 / 여성컷 22,000원)이며 직급 별 차등 금액이 적용됩니다(실장·부원장 남성컷 22,000원·여성컷 25,000원 / 원장 남성컷 25,000원·여성컷 28,000원). 펌·염색은 기장(S 1만원, M 2만원, L 3만원, LL 4만원 추가)과 모발 상태에 따라 차이가 있을 수 있으며, 시술 전 상담 시 정확히 안내해 드립니다.',
   },
   {
     q: '진행 중인 할인이 있나요?',
